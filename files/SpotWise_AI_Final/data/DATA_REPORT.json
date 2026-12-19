@@ -1,0 +1,46 @@
+{
+  "built_at": "2026-12-19 16:24",
+  "stores": {
+    "raw_rows": 159689,
+    "busan_rows": 159689,
+    "dongs": 206,
+    "industry_rows": {
+      "기타": 74224,
+      "소매점": 38887,
+      "음식점": 33713,
+      "카페": 7965,
+      "분식": 2732,
+      "디저트": 2168
+    },
+    "has_gu": true
+  },
+  "resident": {
+    "month": "202606",
+    "dongs": 205,
+    "has_gu": true,
+    "source": "생활인구 주거인구(같은 파일)"
+  },
+  "living": {
+    "month": "202606",
+    "dongs": 205,
+    "definition": "직장인구 + 방문인구 (주거인구 제외)",
+    "has_gu": true
+  },
+  "rent": null,
+  "merge": {
+    "store_dongs": 206,
+    "matched_dongs": 205,
+    "coverage": 0.9951,
+    "missing_resident": [
+      "신호동(강서구)"
+    ],
+    "missing_living": [
+      "신호동(강서구)"
+    ],
+    "ambiguous_excluded": []
+  },
+  "output_rows": 1025,
+  "warnings": [
+    "행정동 이름이 비어 있는 행 102개는 결합할 수 없어 제외했습니다."
+  ]
+}
